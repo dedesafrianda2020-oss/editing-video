@@ -1,0 +1,6 @@
+{
+  "name": "KarsaCut Studio",
+  "description": "Studio penyuntingan video vertikal 9:16 profesional dengan color grading sinematik, mastering audio, subtitle beraksen kuning, analisis AI Director, dan ekspor MP4 1080x1920 30 FPS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
